@@ -1,0 +1,7 @@
+interface:
+  display_name: "Claude JSONL to MD"
+  short_description: "Convert one Claude Code session JSONL into claude-history.md"
+  default_prompt: "Use $claude-jsonl-to-md to convert a workspace Claude Code JSONL file into claude-history.md."
+
+policy:
+  allow_implicit_invocation: true
